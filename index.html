@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/fontawesome.min.css" integrity="sha512-P9vJUXK+LyvAzj8otTOKzdfF1F3UYVl13+F8Fof8/2QNb8Twd6Vb+VD52I7+87tex9UXxnzPgWA3rH96RExA7A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
         <title>menu 2</title>
         <style>
             .h_pl0{
@@ -12,18 +13,19 @@
             margin: 0px;
             background: #bdcbe5;
             font-family: Arial, Helvetica, sans-serif;
+            background-image: url(./img/bg.jpg);
+            background-size: contain;   
         }  
         header{
             width: 100%;
-            height: 300px;
-            border: 1px dashed red;
 
 
         }
         div.main{
             width: 100%;
             height: 4000px;
-            border: 1px dashed blue;
+            margin-left: 174px;
+            margin-top: 50px;
         }
         footer{
             width: 100%;
@@ -31,12 +33,13 @@
             border: 1px dashed green;
         }
         header > nav {
-            height: 68px;
+            height: 54px;
             width: 80%;
             background: #fff;
             margin: auto;
             border-radius: 10px;
             box-shadow: 0px 0px 10px 10px rgba(0,0,0,0.1);
+            clear: both;
         }
         header h1{
             margin-top: 87px;
@@ -44,18 +47,15 @@
             text-shadow: 0px 1px 1px #fff;
             text-align: center;
         }
-        header > nav > ul{
+        ul{
             list-style: none;
         }
-        
         header > nav > ul > li{
             float: left;
         }
         header > nav > ul > li > a{
             display: block;
-            padding: 25px;
-            text-decoration: none;
-            color: #6a6a6a;
+            padding: 18px 25px;
             border-right: 1px solid #d9d9d9;            
         }
         .menu > li{
@@ -65,47 +65,108 @@
             background: #fff;
             padding-bottom: 32px;
         }
-        .menu > li:hover .submenu{
+        li:hover > .submenu{
             display:block;
 
+        }
+
+        a{
+             color: #6a6a6a;
         }
 
         .submenu{
             display: none;
             width: 294px;
-            height: 335px;
             background: #fff;
             position: absolute;
-            top: 75px;
+            top: 61px;
             left: 0px;
             border-radius: 10px;
             border-top-left-radius: 0px;
+            
         }
-       
+        .menu > li:nth-child(3) > a::after{
+            content: "▼";
+        }
+        .a_left{
+            float: left;
+        }
+        .a_right{
+            float:right;
+        }
+        .h_m0{
+            margin: 0px;
+        }
+        .submenu > li > a{
+            display: block;
+            padding: 25px;
+            border-bottom: 1px solid #d9d9d9 ;
+        }
+
+        a{
+            text-decoration: none;
+        }
+    
+        .submenu2{
+            display: none;
+            position: absolute;
+            width: 292px;
+            top: 32px;
+            left: 270px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px 10px rgba(0,0,0,0.1);
+        
+        }
+        
         </style>
     </head>
     <body>
         <header>
             <h1>Pure CSS3 Mega Menu</h1>
             <nav>
-                <ul class="h_pl0 menu">
+                <ul class="h_pl0 menu a_left h_m0">
                     <li>
                         <a href="#">Home</a>
                     </li>
                     <li>
                         <a href="#">About</a>
-                        <ul class="submenu ">
+                        <ul class="submenu h_pl0">
                             <li>
-                                <a href=""></a>
+                                <a href="#">News</a>
+                                <ul class="submenu submenu2 h_pl0">
+                                    <li>
+                                        <a href="#">Company</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">products</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Company</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="">Mission</a>
+                            </li>
+                            <li>
+                                <a href="">Our temes</a>
+                            </li>
+                            <li>
+                                <a href="">Rewards</a>
+                            </li>
+                            <li>
+                                <a href="">Certificates</a>
                             </li>
                         </ul>
                     </li>
                     <li>
-                        <a href="#">Portfolio</a>
+                        <a href="#"><i class="fas fa-briefcase"></i> Portfolio</a>
                     </li>
                     <li>
                         <a href="#">Content</a>
                     </li>
+                </ul>
+                <ul class="h_pl0 menu a_right h_m0">
                     <li>
                         <a href="#">Home</a>
                     </li>
@@ -116,7 +177,15 @@
             </nav>
         </header>
         <div class="main">
-
+            <h1>Overview and features</h1>
+            <h5>Customization wizard with unlimited colors and TOP 50 google web fonts. It helps you to customize menu without any code editing.</h5>
+            <h5>Fully responsive and looks great on any device: phone, pad, laptop, desktop. Resize your browser window to see it in action.</h5>
+            <h5>249 vector icons. It means that Mega Menu is retina ready and looks perfect on any zoom. You can find all available icons here.</h5>
+            <h5>Tested and works in all modern browsers and platforms: Mac OS (sifari, chrome, firefox, opera), Windows OS (sifari, chrome, firefox, opera, IE8, IE9, IE10), iPhone, iPad, Android.</h5>
+            <h5>Optimized for mobile devices. First click shows dropdown, second click perform link functionality. Try to use menu on iPhone or iPad to see it in action.</h5>
+            <h5>Can be pined to the top of screen and stays there while page scrolling (just add "pcss3mm-fixed" class to the menu container).</h5>
+            <h5>Well designed search, contacts, login and registration forms, witch are created with help of Pure CSS3 Forms Set.</h5>
+            <h5>Flexible and responsive grid system for nested elements. Looking for example? Simply scroll down this page.</h5>
         </div>
         <footer>
 
